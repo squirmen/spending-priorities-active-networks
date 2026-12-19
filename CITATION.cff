@@ -4,9 +4,11 @@ title: "SPAN: Spending Priorities for Active Networks"
 type: software
 authors:
   - family-names: Welch
-    given-names: Tim
-version: 2.0.2
-date-released: "2026-10-02"
+    given-names: Timothy F.
+    affiliation: "Better Places Lab, Waipapa Taumata Rau | University of Auckland"
+    orcid: "https://orcid.org/0000-0002-9789-0630"
+version: 2.0.3
+date-released: "2026-12-20"
 repository-code: "https://github.com/squirmen/spending-priorities-active-networks"
 url: "https://span.tfwelch.com"
 license: MIT

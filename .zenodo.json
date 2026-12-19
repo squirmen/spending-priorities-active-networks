@@ -1,0 +1,30 @@
+{
+  "title": "SPAN: Spending Priorities for Active Networks",
+  "upload_type": "software",
+  "description": "<p>An open research tool that ranks possible new cycling links in Auckland, New Zealand, and puts them in a build order for a goal and a budget. It shows what each link would add, what it costs and how firm the estimate is, and checks which upgrades must be built together to complete a journey. Versions up to 1.0 were released as the Auckland Cycling Investment Workbench.</p><p>Live tool: <a href=\"https://span.tfwelch.com\">span.tfwelch.com</a>. Methodological sources: NOTICE.md in the repository.</p>",
+  "creators": [
+    {
+      "name": "Welch, Timothy F.",
+      "affiliation": "Better Places Lab, Waipapa Taumata Rau | University of Auckland",
+      "orcid": "0000-0002-9789-0630"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "cycling",
+    "active transport",
+    "transport planning",
+    "investment prioritisation",
+    "network connectivity",
+    "Auckland",
+    "New Zealand"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://span.tfwelch.com",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    }
+  ],
+  "language": "eng"
+}
